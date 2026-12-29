@@ -1,0 +1,169 @@
+{
+    "name": "Prabesh Aryal",
+    "socialLinks": [
+        "prabesharyal",
+        "prabesharyalnp",
+        "prabe.sh",
+        "hire@prabe.sh",
+        "+9779864414972"
+    ],
+    "educationList": [
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a973c1d9c4",
+            "startDate": "2022",
+            "endDate": "2026",
+            "course": "Bachelors in Computer Engineering, Baku Engineering University",
+            "grade": "GPA: 87.8/100"
+        },
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a973c1d9c5",
+            "startDate": "2019",
+            "endDate": "2021",
+            "course": "High School, Kathmandu Model College",
+            "grade": "GPA: 3.08/4.0"
+        },
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a973c1d9c6",
+            "startDate": "2013",
+            "endDate": "2019",
+            "course": "Secondary School, Horizon GBS School",
+            "grade": "GPA: 3.70/4"
+        }
+    ],
+    "workActivities": [
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a973c1d9c7",
+            "designation": "Full Stack Developer Intern, Sciever Inc.",
+            "startDate": "Mar 2024",
+            "endDate": "Mar 2024",
+            "description": "Contributed to MERN stack development projects, including React, Node.js, and MongoDB. Participated in agile methodologies and collaborative teamwork. Enhanced skills in Redux and TypeScript."        },
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a973c1d9c9",
+            "designation": "Social Media Manager, BEU",
+            "startDate": "Feb 2023",
+            "endDate": "Jul 2024",
+            "description": "Handled social medias and made engaging  contents, Public relations activities"        
+        },
+        {
+            "id": "7703d45a-c320-409e-8ec5-24a973c1d9c4",
+            "designation": "Content Creator, Hacker Hero",
+            "startDate": "Aug 2016",
+            "endDate": "Jul 2022",
+            "description": "Video production,editing, and design, Proficient in Adobe Suite"
+        },
+        {
+            "id": "770cc1ca-b327-409e-8ec5-24a973c1d9c4",
+            "designation": "Python & Web Developer/Designer, Freelance",
+            "startDate": "Oct 2019",
+            "endDate": "Present",
+            "description": "Developed advanced web applications, Cloud computing, server management and automation as a freelancer to several clients."        
+        },
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24aa3Hc1d9c7",
+            "designation": "Clamphook (an Edtech Company)",
+            "startDate": "Apr 2023",
+            "endDate": "June 2023",
+            "description": "Fill something if required. I worked here for small role, just if you need additional experience to show fill with job requirement position."
+        },
+        {
+            "id": "770UU6Za-c320-409e-8ec5-asdfgghdsedc",
+            "designation": "Hyperce (An Ecommerce Suite Partner)",
+            "startDate": "Apr 2023",
+            "endDate": "Jun 2023",
+            "description": "Fill something if required. I havent't work here, just if you need additional experience to show fill with job requirement position."
+        },
+        {
+            "id": "770UU6Za-c320-oane-8ec5-24a973c1d9c7",
+            "designation": "prabe.sh, CEO",
+            "startDate": "Apr 2023",
+            "endDate": "Present",
+            "description": "Fill something if required. I own This domain, just if you need additional experience to show fill with job requirement position."
+        },
+        {
+            "id": "770UU6Za-c320-409e-8ec5-24a973c1d9c7",
+            "designation": "codechod.com, CEO",
+            "startDate": "Apr 2023",
+            "endDate": "Present",
+            "description": "Fill something if required. I own This domain, just if you need additional experience to show fill with job requirement position."
+        }
+    ],
+    "skillList": [
+        {
+            "id": "770cc1ca-7b3-409e-8ec5-24a973c1d9c4",
+            "position": "Programming Languages",
+            "techstack": " Python, C++, JavaScript, C, Java, PHP, Javascript, Go, C#, .NET"
+        },
+        {
+            "id": "770cc1ca-c320-fgj0-8ec5-24a973c1d9c4",
+            "position": "Databases",
+            "techstack": "SQL, BigQuery, MongoDB, DynamoDB, CloudSQL"        }
+            ,{
+                "id": "770cc1ca-c320-409e-ibvf-24a973c1d9c4",
+                "position": "Web Development",
+                "techstack": " HTML5, CSS3, React, Redux, Node.js, express.js, Sass, Bootstrap, Tailwind, jQuery, D3.js, Django, Flask, REST APIs"
+            },
+            {
+                "id": "770cc1ca-c320-409e-9jgf-24a973c1d9c4",
+                "position": "Cloud and DevOps",
+                "techstack": "Google Cloud, Alibaba Cloud,Azure, Amazon Web Services(AWS) , Firebase, Heroku, Render, DigitalOcean, Vercel, Docker, Kubernetes"
+            },
+                    {
+                        "id": "770cc1ca-c320-409e-8ec5-24b973c1d9c4",
+                        "position": "Operating Systems",
+                        "techstack": "Linux, Windows, Android, IOS"
+                    }
+                    ,{
+                        "id": "770cc1ca-c320-489e-8ec5-24a973c1d9c4",
+                        "position": "Other Skills",
+                        "techstack":"Git, GitHub, Bash, Android Studio, Adobe Suite, Microsoft Office, Selenium"
+                    },{
+                        "id": "770cc1ca-c820-609e-8ec5-24a973c1d9c4",
+                        "position": "Natural Languages",
+                        "techstack": "Nepali, English, Hindi, Urdu & Azerbaijani"
+                    },
+                    {
+                        "id": "770cc1ca-c920-609e-8ec5-24a973c1d9c4",
+                        "position": "Design",
+                        "techstack": "Wix, Adobe XD, Figma, Photoshop, Inkscape, GIMP"
+                    }
+
+    ],
+    "projectActivities": [
+        {
+            "id": "770cc1ca-c320-409e-8xc5-24a973c1d9c4",
+            "title": "Dalbhat Power Bot",
+            "url": "https://t.me/dalbhatpowerbot",
+            "description": "The most advanced bot that does everything for you, being from a wife to being a handy tool a developer must have." }
+        ,
+        {
+            "id": "770cc1ca-c320-409e-8ec5-24a97wc1d9c4",
+            "title": "Professsional CV Builder",
+            "url": "https://github.com/prabesharyal/professional-cv-builder",
+            "description": "A developer friendly CV maker which lets make you customizable CV based on the job requirements you provide."
+        },
+        {
+            "id": "770cc1ca-c320-409e-8ec5-2ca973c1d9c4",
+            "title": "Instagram Downloader ",
+            "url": "https://github.com/prabesharyal/ig_dlp",
+            "description": " A well coded Instagram Downloader module which helps you to download Instagram Posts, Reels and Stories  in very simple way using python and is capable of returning downloaded file_list and Captions."
+        },
+        {
+            "id": "isnbduag-83bs-409e-8ec5-22a973c1d9c4",
+            "title": "Full Stack Projects Cluster",
+            "url": "https://www.freecodecamp.org/prabesharyal",
+            "description": "Legacy Full Stack Certification from freecodecamp, a testament to my successful completion of an array of projects and the mastery of various languages and frameworks."},
+            {
+            "id": "770cc1ca-c320-4G9e-8ec5-22a973c1d9c4",
+            "title": "Scraper for Shopify Site",
+            "url": "https://github.com/prabesharyal/websitesite_scraper_py_requests",
+            "description": "Where my all public and private projects rest in peace."
+        },
+                {
+                    "id": "770cc1ca-c320-409e-8ec5-22a973c1d9c4",
+                    "title": "Diverse Coding Portfolio",
+                    "url": "https://www.github.com/prabesharyal",
+                    "description": " Explore a compilation of my diverse coding projects showcasing pro ciency in Python,JavaScript, HTML, CSS, and C. From web development to programming challenges, this collection demonstrates my ability to create e cient and innovative solutions. Dive into a medley of code snippets that underscore my commitment to continuous learning and passion for coding."
+                }
+    ]
+
+}
