@@ -1,0 +1,76 @@
+{
+    "name": "Your Name",
+    "socialLinks": [
+        "username",
+        "username",
+        "mysite.com",
+        "email@mysite.com",
+        "+ 00.0000.000"
+    ],
+    "educationList": [
+        {
+            "startDate": "2030",
+            "endDate": "present",
+            "course": "PhD (Subject) at University",
+            "grade": "GPA: 4.0/4.0",
+            "id": "ecd0de4a-5ef8-430b-a64b-a3deba691f8a"
+        },
+        {
+            "startDate": "2023",
+            "endDate": "2027",
+            "course": "Bachelor’s Degree at College",
+            "grade": "GPA: 4.0/4.0",
+            "id": "51258092-a9a8-434b-91b8-97fb68712ac2"
+        },
+        {
+            "startDate": "2022",
+            "endDate": "2021",
+            "course": "Class 12th Some Board",
+            "grade": "Grade",
+            "id": "c07fefda-f313-48c0-aba5-6226f6950fcd"
+        },
+        {
+            "startDate": "2021",
+            "endDate": "2020",
+            "course": "Class 10th Some Board",
+            "grade": "Grade",
+            "id": "29a064c1-c154-4069-b286-d2dc226e11e2"
+        }
+    ],
+    "workActivities": [
+        {
+            "designation": "Designation",
+            "startDate": "Jan 2021",
+            "endDate": "present",
+            "description": "long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width",
+            "id": "08cc15f9-0d93-49df-b13f-6503dddc4a09"
+        },
+        {
+            "designation": "Designation",
+            "startDate": "Mar 2019",
+            "endDate": "Jan 2021",
+            "description": "long long line of blah blah that will wrap when the table fills the column width again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah. again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah",
+            "id": "2ad3c221-57b8-4009-9014-b5291117bc2f"
+        }
+    ],
+    "skillList": [
+        {
+            "position": "Some Skills",
+            "techstack": "This, That, Some of this and that etc.",
+            "id": "44218cca-b453-4ac1-a8e9-07ec6531afeb"
+        },
+        {
+            "position": "Some More Skills",
+            "techstack": " Also some more of this, Some more that, And some of this and that etc.",
+            "id": "6b4ac0cb-3a34-4c9b-a3d5-3b81244d4857"
+        }
+    ],
+    "projectActivities": [
+        {
+            "title": "Some Project",
+            "url": "something.com",
+            "description": "long long line of blah blah that will wrap when the table fills the column width again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah. again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah",
+            "id": "a10b5c24-6ac9-4ee1-bc27-c465a641a9eb"
+        }
+    ]
+}

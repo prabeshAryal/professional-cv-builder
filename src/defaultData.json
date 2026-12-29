@@ -1,0 +1,70 @@
+{
+    "name": "Prabesh Aryal",
+    "socialLinks": [
+        "prabesharyal",
+        "prabesharyalnp",
+        "prabe.sh",
+        "hire@prabe.sh",
+        "+994557015524"
+    ],
+    "educationList": [
+        {
+            "startDate": "2022",
+            "endDate": "2026",
+            "course": "Bachelors in Computer Engineering at Baku Engineering University",
+            "grade": "GPA: 86/100"
+        },
+        {
+            "startDate": "2019",
+            "endDate": "2021",
+            "course": "Grade 12th NEB Board",
+            "grade": "GPA: 3.08/4.0"
+        },
+        {
+            "startDate": "2013",
+            "endDate": "2019",
+            "course": "Class 10th NEB Board",
+            "grade": "GPA: 3.70/4"
+        }
+    ],
+    "workActivities": [
+        {
+            "designation": "Full Stack Developer Intern, Sciever Inc.",
+            "startDate": "March 2024",
+            "endDate": "March 2024",
+            "description": "long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width"        },
+        {
+            "designation": "Social Media Manager, BEU",
+            "startDate": "Feb 2023",
+            "endDate": "July 2024",
+            "description": "long long line of blah blah that will wrap when the table fills the column width again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah. again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah"        },
+        {
+            "designation": "Content Creator, Hacker Hero",
+            "startDate": "August 2016",
+            "endDate": "April 2023",
+            "description": "long long line of blah blah that will wrap when the table fills the column width again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah. again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah"
+        }
+    ],
+    "skillList": [
+        {
+            "position": "Programming",
+            "techstack": "C, C++, Java, Python, PHP, Javascript, Go, C#, .NET"
+        },
+        {
+            "position": "Databases",
+            "techstack": "SQL, BigQuery, MongoDB, DynamoDB, CloudSQL"        }
+    ],
+    "projectActivities": [
+        {
+            "title": "Dalbhat Power Bot",
+            "url": "https://t.me/dalbhatpowerbot",
+            "description": "The most advanced bot that does everything for you, being from a wife to being a handy tool a developer must have." }
+        ,
+        {
+            "title": "AI Resume Builder",
+            "url": "https://github.com/prabesharyal/aicvbuilder",
+            "description": "A developer friendly CV maker you've never imagined of."
+        }
+    ]
+
+}
